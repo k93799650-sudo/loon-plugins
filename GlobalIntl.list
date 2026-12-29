@@ -1,7 +1,8 @@
 # 海外综合分流（社交/Google/开发/兜底）妲西纳版 (Loon Remote Rule)
 # Updated: 2026-12-29
 # Sources (public): Google; Twitter; Telegram; Instagram; Whatsapp; GitHub; Microsoft; Apple; Wikipedia; Reddit; Discord; Global-bm7
-# Total: 1552
+# Total: 1555
+# Note 2026-12-29: received blog.google, googletraveladservices.com, naver.com and USER-AGENT,Microsoft* from ChinaDirect.
 
 DOMAIN,api.imem.app
 DOMAIN,api.swiftgram.app
@@ -203,6 +204,7 @@ DOMAIN-SUFFIX,bintray.com
 DOMAIN-SUFFIX,biying.com
 DOMAIN-SUFFIX,blazor.net
 DOMAIN-SUFFIX,blink.org
+DOMAIN-SUFFIX,blog.google
 DOMAIN-SUFFIX,blogblog.com
 DOMAIN-SUFFIX,blogger.com
 DOMAIN-SUFFIX,blogspot.ae
@@ -743,6 +745,7 @@ DOMAIN-SUFFIX,googletagmanager.com
 DOMAIN-SUFFIX,googletagservices-cn.com
 DOMAIN-SUFFIX,googletagservices.com
 DOMAIN-SUFFIX,googletraveladservices-cn.com
+DOMAIN-SUFFIX,googletraveladservices.com
 DOMAIN-SUFFIX,googleusercontent.com
 DOMAIN-SUFFIX,googlevads-cn.com
 DOMAIN-SUFFIX,googleventures.com
@@ -1022,6 +1025,7 @@ DOMAIN-SUFFIX,mwf-service.akamaized.net
 DOMAIN-SUFFIX,myhomemsn.com
 DOMAIN-SUFFIX,mymicrosoft.com
 DOMAIN-SUFFIX,myoctocat.com
+DOMAIN-SUFFIX,naver.com
 DOMAIN-SUFFIX,near.by
 DOMAIN-SUFFIX,nest.com
 DOMAIN-SUFFIX,neverware.com
@@ -1522,36 +1526,36 @@ IP-CIDR6,2a01:b740::/32,no-resolve
 IP-CIDR6,2a0a:f280::/29,no-resolve
 IP-CIDR6,2a0a:f280::/32,no-resolve
 USER-AGENT,%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*
-USER-AGENT,*FindMyiPhone?
-USER-AGENT,*Music?
-USER-AGENT,*WeatherFoundation*
 USER-AGENT,*com.apple.Maps?
 USER-AGENT,*com.apple.mobileme.fmip1
 USER-AGENT,*com.google.Drive*
+USER-AGENT,*FindMyiPhone?
+USER-AGENT,*Music?
+USER-AGENT,*WeatherFoundation*
 USER-AGENT,AppleNews*
+USER-AGENT,battleroyale*
+USER-AGENT,com.apple.appstored*
+USER-AGENT,com.apple.Maps
+USER-AGENT,com.apple.news*
+USER-AGENT,com.apple.trustd*
 USER-AGENT,Duolingo*
-USER-AGENT,FMDClient*
-USER-AGENT,FMFD*
 USER-AGENT,FindMyFriends*
 USER-AGENT,FindMyiPhone*
+USER-AGENT,FMDClient*
+USER-AGENT,FMFD*
+USER-AGENT,fmflocatord*
+USER-AGENT,geod*
 USER-AGENT,Google.Drive*
+USER-AGENT,hearthstone*
+USER-AGENT,locationd*
 USER-AGENT,Maps*
 USER-AGENT,Microsoft*
 USER-AGENT,Music*
 USER-AGENT,OneDrive*
 USER-AGENT,OneDriveiOSApp*
+USER-AGENT,passd*
 USER-AGENT,PayPal*
 USER-AGENT,Roam*
 USER-AGENT,TwDramas
 USER-AGENT,Wallet*
 USER-AGENT,WhatsApp*
-USER-AGENT,battleroyale*
-USER-AGENT,com.apple.Maps
-USER-AGENT,com.apple.appstored*
-USER-AGENT,com.apple.news*
-USER-AGENT,com.apple.trustd*
-USER-AGENT,fmflocatord*
-USER-AGENT,geod*
-USER-AGENT,hearthstone*
-USER-AGENT,locationd*
-USER-AGENT,passd*

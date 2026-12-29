@@ -2,12 +2,12 @@
 # Updated: 2026-12-29
 # Sources (public): 规则修正 Unbreak; 国内媒体 Streaming; 微信直连 WeChat; ASN.China; ChinaMedia; LocalAreaNetwork; ChinaMax
 # LAN private ranges + GEOIP,CN included explicitly.
-# Total: 18229
+# Total: 18202
 # Note 2026-12-29c: last two YouTube USER-AGENT rules removed (asterisk mismatch in previous filter).
+# Note 2026-12-29d: moved 27 overseas lines to StreamingIntl (23) and GlobalIntl (4): Abema/Viu/BBC/DAZN, Deezer/Pandora/Paramount+/Peacock/SoundCloud/Tidal, tiktokcdn- keyword, Apple TV domains, blog.google, naver.com, USER-AGENT Microsoft*.
 
 DOMAIN,analytics.strava.com
 DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,WeChat
-DOMAIN,api-abematv.bucketeer.jp
 DOMAIN,apiintl.biliapi.net
 DOMAIN,apm-misaka.biliapi.net
 DOMAIN,app.adjust.com
@@ -67,7 +67,6 @@ DOMAIN,jx.xmflv.com
 DOMAIN,jx1.hangzhou-aliyun-oss.com
 DOMAIN,kktv-theater.kk.stream
 DOMAIN,liangma.me
-DOMAIN,linear.tv.apple.com
 DOMAIN,link.theplatform.com
 DOMAIN,litvfreemobile-hichannel.cdn.hinet.net
 DOMAIN,livew.l.qq.com
@@ -110,7 +109,6 @@ DOMAIN,t.nanlanling.com
 DOMAIN,t22.cdn2020.com
 DOMAIN,tencentmap.wechat.com,WeChat
 DOMAIN,theater-kktv.cdn.hinet.net
-DOMAIN,tv.applemusic.com
 DOMAIN,ukzy.ukubf4.com
 DOMAIN,upos-bstar-mirrorakam.akamaized.net
 DOMAIN,upos-bstar1-mirrorakam.akamaized.net
@@ -172,9 +170,6 @@ DOMAIN-SUFFIX,8hznvd.top
 DOMAIN-SUFFIX,8pxxrs.top
 DOMAIN-SUFFIX,8rrhwg.top
 DOMAIN-SUFFIX,8vwgnb.top
-DOMAIN-SUFFIX,abema-tv.com
-DOMAIN-SUFFIX,abema.io
-DOMAIN-SUFFIX,abema.tv
 DOMAIN-SUFFIX,acg.tv
 DOMAIN-SUFFIX,acgvideo.com
 DOMAIN-SUFFIX,acl4.ssr
@@ -189,8 +184,6 @@ DOMAIN-SUFFIX,bahamut.com.tw
 DOMAIN-SUFFIX,baidu
 DOMAIN-SUFFIX,bamgrid.com
 DOMAIN-SUFFIX,bangumi.tv
-DOMAIN-SUFFIX,bbc.co.uk
-DOMAIN-SUFFIX,bbci.co.uk
 DOMAIN-SUFFIX,bdzybf7.com
 DOMAIN-SUFFIX,bigfun.cn
 DOMAIN-SUFFIX,bigfunapp.cn
@@ -205,7 +198,6 @@ DOMAIN-SUFFIX,biliintl.co
 DOMAIN-SUFFIX,biliintl.com
 DOMAIN-SUFFIX,bilivideo.cn
 DOMAIN-SUFFIX,bilivideo.com
-DOMAIN-SUFFIX,blog.google
 DOMAIN-SUFFIX,btwuji.com
 DOMAIN-SUFFIX,c4assets.com
 DOMAIN-SUFFIX,captive.apple.com
@@ -221,10 +213,6 @@ DOMAIN-SUFFIX,cjkypo.com
 DOMAIN-SUFFIX,ckzy2.com
 DOMAIN-SUFFIX,ckzycdn2.com
 DOMAIN-SUFFIX,cn
-DOMAIN-SUFFIX,dazn-api.com
-DOMAIN-SUFFIX,dazn.com
-DOMAIN-SUFFIX,dazndn.com
-DOMAIN-SUFFIX,deezer.com
 DOMAIN-SUFFIX,dgbosun.com
 DOMAIN-SUFFIX,dious.cc
 DOMAIN-SUFFIX,disco-api.com
@@ -252,7 +240,6 @@ DOMAIN-SUFFIX,fghio3456sa.online
 DOMAIN-SUFFIX,fsvod1.com
 DOMAIN-SUFFIX,ft.com
 DOMAIN-SUFFIX,gamer.com.tw
-DOMAIN-SUFFIX,googletraveladservices.com
 DOMAIN-SUFFIX,gzhyhd.com
 DOMAIN-SUFFIX,h5xb.me
 DOMAIN-SUFFIX,hamivideo.hinet.net
@@ -268,7 +255,6 @@ DOMAIN-SUFFIX,hz.netease.com
 DOMAIN-SUFFIX,icbc
 DOMAIN-SUFFIX,im9.com
 DOMAIN-SUFFIX,img1.mandudu.com
-DOMAIN-SUFFIX,indazn.com
 DOMAIN-SUFFIX,inter.iqiyi.com
 DOMAIN-SUFFIX,inter.ptqy.gitv.tv
 DOMAIN-SUFFIX,intl.iqiyi.com
@@ -314,7 +300,6 @@ DOMAIN-SUFFIX,music.163.com
 DOMAIN-SUFFIX,my.router
 DOMAIN-SUFFIX,my5.tv
 DOMAIN-SUFFIX,mytvsuper.com
-DOMAIN-SUFFIX,naver.com
 DOMAIN-SUFFIX,ncww8j.com
 DOMAIN-SUFFIX,networkcheck.kde.org
 DOMAIN-SUFFIX,nicovideo.jp
@@ -326,10 +311,7 @@ DOMAIN-SUFFIX,overcast.fm
 DOMAIN-SUFFIX,p-cdn.us
 DOMAIN-SUFFIX,p.to
 DOMAIN-SUFFIX,p8olrc.com
-DOMAIN-SUFFIX,pandora.com
-DOMAIN-SUFFIX,paramountplus.com
 DOMAIN-SUFFIX,pbs.org
-DOMAIN-SUFFIX,peacocktv.com
 DOMAIN-SUFFIX,peiluyou.com
 DOMAIN-SUFFIX,phicomm.me
 DOMAIN-SUFFIX,phncdn.com
@@ -358,7 +340,6 @@ DOMAIN-SUFFIX,smdy91.com
 DOMAIN-SUFFIX,smtcdns.net
 DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,sohu
-DOMAIN-SUFFIX,soundcloud.com
 DOMAIN-SUFFIX,stats.qiumibao.com
 DOMAIN-SUFFIX,szgpmy.com
 DOMAIN-SUFFIX,taobao
@@ -366,7 +347,6 @@ DOMAIN-SUFFIX,tendawifi.com
 DOMAIN-SUFFIX,tenpay.com,WeChat
 DOMAIN-SUFFIX,test.steampowered.com
 DOMAIN-SUFFIX,tiantiandy.com
-DOMAIN-SUFFIX,tidal.com
 DOMAIN-SUFFIX,tmall
 DOMAIN-SUFFIX,tplinkwifi.net
 DOMAIN-SUFFIX,tplogin.cn
@@ -378,8 +358,6 @@ DOMAIN-SUFFIX,unicom
 DOMAIN-SUFFIX,up-hl.3g.qq.com,WeChat
 DOMAIN-SUFFIX,v.smtcdns.com
 DOMAIN-SUFFIX,vdm3.com
-DOMAIN-SUFFIX,viu.com
-DOMAIN-SUFFIX,viu.tv
 DOMAIN-SUFFIX,vqlwe8.com
 DOMAIN-SUFFIX,vv.video.qq.com
 DOMAIN-SUFFIX,vweixinthumb.tc.qq.com,WeChat
@@ -464,7 +442,6 @@ DOMAIN-KEYWORD,officecdn
 DOMAIN-KEYWORD,qiyi
 DOMAIN-KEYWORD,stripe
 DOMAIN-KEYWORD,taobao
-DOMAIN-KEYWORD,tiktokcdn-
 DOMAIN-KEYWORD,vip.lz-cdn
 DOMAIN-KEYWORD,weibo
 USER-AGENT,%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%95%86%E9%93%B6%E8%A1%8C*
@@ -505,7 +482,6 @@ USER-AGENT,MicroMessenger%20Client
 USER-AGENT,MicroMessenger*
 USER-AGENT,MicroMessenger*,WeChat
 USER-AGENT,MicroMessengerClient*
-USER-AGENT,Microsoft*
 USER-AGENT,MiguVideo*
 USER-AGENT,Moke*
 USER-AGENT,MOO%E9%9F%B3%E4%B9%90*
@@ -14953,7 +14929,6 @@ IP-CIDR6,2402:b940::/32,no-resolve
 IP-CIDR6,2402:b980::/32,no-resolve
 IP-CIDR6,2402:ba80::/32,no-resolve
 IP-CIDR6,2402:bac0::/32,no-resolve
-IP-CIDR6,2402:bbc0::/32,no-resolve
 IP-CIDR6,2402:bf80::/32,no-resolve
 IP-CIDR6,2402:c20::/32,no-resolve
 IP-CIDR6,2402:c280::/32,no-resolve
@@ -15448,7 +15423,6 @@ IP-CIDR6,2404:b440::/32,no-resolve
 IP-CIDR6,2404:b4c0::/32,no-resolve
 IP-CIDR6,2404:b80::/32,no-resolve
 IP-CIDR6,2404:b900::/32,no-resolve
-IP-CIDR6,2404:bbc0::/32,no-resolve
 IP-CIDR6,2404:bc0::/32,no-resolve
 IP-CIDR6,2404:bc40::/32,no-resolve
 IP-CIDR6,2404:c1c0::/32,no-resolve

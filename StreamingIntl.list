@@ -1,9 +1,11 @@
 # 海外流媒体分流 妲西纳版 (Loon Remote Rule)
 # Updated: 2026-12-29
 # Sources (public): Netflix; YouTube; HBO; Spotify; TikTok-bm7; TikTok-Semporia; Twitch; PrimeVideo; Hulu; GlobalMedia
-# Total: 2498
+# Total: 2521
 # Note 2026-12-29b: received foreign streaming USER-AGENT rules + Disney domains from ChinaDirect.
+# Note 2026-12-29c: received 23 lines from ChinaDirect (Abema, Viu, BBC incl. v6 ranges, DAZN, Deezer/Pandora/Paramount+/Peacock/SoundCloud/Tidal, tiktokcdn- keyword, Apple TV/Music domains).
 
+DOMAIN,api-abematv.bucketeer.jp
 DOMAIN,atv-ps.amazon.com
 DOMAIN,audio4-ak-spotify-com.akamaized.net
 DOMAIN,avodmp4s3ww-a.akamaihd.net
@@ -20,6 +22,7 @@ DOMAIN,h-netflix.online-metrix.net
 DOMAIN,heads-ak-spotify-com.akamaized.net
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com
+DOMAIN,linear.tv.apple.com
 DOMAIN,live-mediashield-ava-hulustream-com.akamaized.net
 DOMAIN,netflix.com.edgesuite.net
 DOMAIN,p16-tiktokcdn-com.akamaized.net
@@ -27,13 +30,19 @@ DOMAIN,spotify.com.edgesuite.net
 DOMAIN,spotify.map.fastly.net
 DOMAIN,spotify.map.fastlylb.net
 DOMAIN,trae-api-sg.mchost.guru
+DOMAIN,tv.applemusic.com
 DOMAIN,www.amazon.com
 DOMAIN-SUFFIX,112263.com
+DOMAIN-SUFFIX,abema-tv.com
+DOMAIN-SUFFIX,abema.io
+DOMAIN-SUFFIX,abema.tv
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,amazonvideo.com
 DOMAIN-SUFFIX,assetshuluimcom-a.akamaihd.net
 DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net
+DOMAIN-SUFFIX,bbc.co.uk
+DOMAIN-SUFFIX,bbci.co.uk
 DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
 DOMAIN-SUFFIX,byspotify.com
 DOMAIN-SUFFIX,bytedapm.com
@@ -50,6 +59,10 @@ DOMAIN-SUFFIX,cinemax.com
 DOMAIN-SUFFIX,cookielaw.org
 DOMAIN-SUFFIX,cws-hulu.conviva.com
 DOMAIN-SUFFIX,dai3fd1oh325y.cloudfront.net
+DOMAIN-SUFFIX,dazn-api.com
+DOMAIN-SUFFIX,dazn.com
+DOMAIN-SUFFIX,dazndn.com
+DOMAIN-SUFFIX,deezer.com
 DOMAIN-SUFFIX,disney-plus.net
 DOMAIN-SUFFIX,disneyplus.com
 DOMAIN-SUFFIX,disneystreaming.com
@@ -137,6 +150,7 @@ DOMAIN-SUFFIX,hulutv.com
 DOMAIN-SUFFIX,huluusa.com
 DOMAIN-SUFFIX,ibytedtos.com
 DOMAIN-SUFFIX,ibyteimg.com
+DOMAIN-SUFFIX,indazn.com
 DOMAIN-SUFFIX,ipstatp.com
 DOMAIN-SUFFIX,isnssdk.com
 DOMAIN-SUFFIX,joinmaidez.com
@@ -184,7 +198,10 @@ DOMAIN-SUFFIX,nowe.com
 DOMAIN-SUFFIX,nowe.hk
 DOMAIN-SUFFIX,onetrust.com
 DOMAIN-SUFFIX,originalhulu.com
+DOMAIN-SUFFIX,pandora.com
+DOMAIN-SUFFIX,paramountplus.com
 DOMAIN-SUFFIX,payhulu.com
+DOMAIN-SUFFIX,peacocktv.com
 DOMAIN-SUFFIX,players.brightcove.net
 DOMAIN-SUFFIX,primevideo.com
 DOMAIN-SUFFIX,prod.hjholdings.tv
@@ -194,6 +211,7 @@ DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,scdn.co
 DOMAIN-SUFFIX,sgpstatp.com
 DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,soundcloud.com
 DOMAIN-SUFFIX,spoti.fi
 DOMAIN-SUFFIX,spotify-com.akamaized.net
 DOMAIN-SUFFIX,spotify-everywhere.com
@@ -210,6 +228,7 @@ DOMAIN-SUFFIX,spotifynewsroom.jp
 DOMAIN-SUFFIX,spotilocal.com
 DOMAIN-SUFFIX,streaks.jp
 DOMAIN-SUFFIX,thehulubraintrust.com
+DOMAIN-SUFFIX,tidal.com
 DOMAIN-SUFFIX,tik-tokapi.com
 DOMAIN-SUFFIX,tiktok.com
 DOMAIN-SUFFIX,tiktokcdn-us.com
@@ -229,6 +248,8 @@ DOMAIN-SUFFIX,twitchcdn.net
 DOMAIN-SUFFIX,twitchsvc.net
 DOMAIN-SUFFIX,us-west-2.amazonaws.com
 DOMAIN-SUFFIX,video.google.com
+DOMAIN-SUFFIX,viu.com
+DOMAIN-SUFFIX,viu.tv
 DOMAIN-SUFFIX,warnermediacdn.com
 DOMAIN-SUFFIX,wide-youtube.l.google.com
 DOMAIN-SUFFIX,withyoutube.com
@@ -430,6 +451,7 @@ DOMAIN-KEYWORD,rthklive
 DOMAIN-KEYWORD,spotify
 DOMAIN-KEYWORD,tiktok
 DOMAIN-KEYWORD,tiktokcdn
+DOMAIN-KEYWORD,tiktokcdn-
 DOMAIN-KEYWORD,tiktokv
 DOMAIN-KEYWORD,ttvnw
 DOMAIN-KEYWORD,tvbanywhere
@@ -2496,6 +2518,8 @@ IP-CIDR,99.80.34.64/26,no-resolve
 IP-CIDR,99.80.88.0/25,no-resolve
 IP-CIDR,99.81.97.56/32,no-resolve
 IP-CIDR6,2402:2a80::/32,no-resolve
+IP-CIDR6,2402:bbc0::/32,no-resolve
+IP-CIDR6,2404:bbc0::/32,no-resolve
 IP-CIDR6,2607:fb10::/32,no-resolve
 IP-CIDR6,2620:100:3000::/40,no-resolve
 IP-CIDR6,2620:10c:7000::/44,no-resolve
