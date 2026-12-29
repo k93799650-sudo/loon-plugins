@@ -2,8 +2,8 @@
 # Updated: 2026-12-29
 # Sources (public): 规则修正 Unbreak; 国内媒体 Streaming; 微信直连 WeChat; ASN.China; ChinaMedia; LocalAreaNetwork; ChinaMax
 # LAN private ranges + GEOIP,CN included explicitly.
-# Total: 18231
-# Note 2026-12-29b: foreign streaming USER-AGENT and Disney domains moved to StreamingIntl.list.
+# Total: 18229
+# Note 2026-12-29c: last two YouTube USER-AGENT rules removed (asterisk mismatch in previous filter).
 
 DOMAIN,analytics.strava.com
 DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,WeChat
@@ -491,8 +491,6 @@ USER-AGENT,bili-inter*
 USER-AGENT,Bilibili*
 USER-AGENT,cmb*
 USER-AGENT,cmblife*
-USER-AGENT,com.google.ios.youtube*
-USER-AGENT,com.google.ios.youtubemusic*
 USER-AGENT,com.kktv.ios.kktv*
 USER-AGENT,DomesticMedia*
 USER-AGENT,eusoft_ting_en_iphone
