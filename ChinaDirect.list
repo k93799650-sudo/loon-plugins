@@ -2,8 +2,8 @@
 # Updated: 2026-12-29
 # Sources (public): 规则修正 Unbreak; 国内媒体 Streaming; 微信直连 WeChat; ASN.China; ChinaMedia; LocalAreaNetwork; ChinaMax
 # LAN private ranges + GEOIP,CN included explicitly.
-# Total: 18271
-# Note 2026-12-29: overseas domains covered by AI/StreamingIntl/GlobalIntl lists removed (they pre-empted the proxy tables).
+# Total: 18231
+# Note 2026-12-29b: foreign streaming USER-AGENT and Disney domains moved to StreamingIntl.list.
 
 DOMAIN,analytics.strava.com
 DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,WeChat
@@ -25,7 +25,6 @@ DOMAIN,c2.monidai.com
 DOMAIN,cbsi.live.ott.irdeto.com
 DOMAIN,cbsplaylistserver.aws.syncbak.com
 DOMAIN,cbsservice.aws.syncbak.com
-DOMAIN,cdn.registerdisney.go.com
 DOMAIN,cdn7.yzzy-tv1.com
 DOMAIN,cp.cloudflare.com
 DOMAIN,d151l6v8er5bdm.cloudfront.net
@@ -232,9 +231,6 @@ DOMAIN-SUFFIX,disco-api.com
 DOMAIN-SUFFIX,discoveryplus.co.uk
 DOMAIN-SUFFIX,discoveryplus.com
 DOMAIN-SUFFIX,discoveryplus.in
-DOMAIN-SUFFIX,disney-plus.net
-DOMAIN-SUFFIX,disneyplus.com
-DOMAIN-SUFFIX,disneystreaming.com
 DOMAIN-SUFFIX,dmc.nico
 DOMAIN-SUFFIX,dmm-extension.com
 DOMAIN-SUFFIX,dmm.co.jp
@@ -483,16 +479,12 @@ USER-AGENT,%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90*
 USER-AGENT,*bili*
 USER-AGENT,*QIYI*
 USER-AGENT,*Vainglory*
-USER-AGENT,AbemaTV*
 USER-AGENT,AcFun*
 USER-AGENT,AdBlock*
-USER-AGENT,All4*
-USER-AGENT,Anime*
 USER-AGENT,Argo*
 USER-AGENT,arrowio*
 USER-AGENT,baiduyinyue
 USER-AGENT,balls*
-USER-AGENT,BBCiPlayer*
 USER-AGENT,Best%20Trace*
 USER-AGENT,bili*
 USER-AGENT,bili-inter*
@@ -502,27 +494,12 @@ USER-AGENT,cmblife*
 USER-AGENT,com.google.ios.youtube*
 USER-AGENT,com.google.ios.youtubemusic*
 USER-AGENT,com.kktv.ios.kktv*
-USER-AGENT,DAZN*
-USER-AGENT,Deezer*
-USER-AGENT,discovery+*
-USER-AGENT,Disney+*
 USER-AGENT,DomesticMedia*
-USER-AGENT,DPlus*
-USER-AGENT,encoreTVB*
 USER-AGENT,eusoft_ting_en_iphone
-USER-AGENT,HBO%20GO%20PROD*
-USER-AGENT,HBO%20NOW*
-USER-AGENT,HBOMAX*
 USER-AGENT,hearthstone*
 USER-AGENT,hide*
 USER-AGENT,Himalaya*
-USER-AGENT,HWTVMobile*
-USER-AGENT,InstantVideo.US*
 USER-AGENT,iQIYI*
-USER-AGENT,ITV_Player*
-USER-AGENT,JOOX*
-USER-AGENT,KKTV*
-USER-AGENT,LINE%20TV*
 USER-AGENT,live4iphone*
 USER-AGENT,MegaWerewolf*
 USER-AGENT,MGTV*
@@ -535,18 +512,10 @@ USER-AGENT,MiguVideo*
 USER-AGENT,Moke*
 USER-AGENT,MOO%E9%9F%B3%E4%B9%90*
 USER-AGENT,MOO*
-USER-AGENT,My5*
-USER-AGENT,mytv*
-USER-AGENT,Naver%20TV*
 USER-AGENT,NeteaseMusic*
-USER-AGENT,Niconico*
 USER-AGENT,Overcast*
-USER-AGENT,Pandora*
-USER-AGENT,PBS*
-USER-AGENT,PeacockMobile*
 USER-AGENT,PPlus*
 USER-AGENT,PPStream*
-USER-AGENT,Prime%20Video*
 USER-AGENT,QIYI*
 USER-AGENT,QQ%E9%9F%B3%E4%B9%90
 USER-AGENT,QQ%e9%9f%b3%e4%b9%90*
@@ -555,17 +524,10 @@ USER-AGENT,qqlive4iphone*
 USER-AGENT,QQMusic*
 USER-AGENT,QYPlayer*
 USER-AGENT,RemotePlay*
-USER-AGENT,SoundCloud*
-USER-AGENT,Spotify*
-USER-AGENT,TaiwanGood*
 USER-AGENT,TeamViewer*
 USER-AGENT,TencentMidasConnect*
-USER-AGENT,TIDAL*
-USER-AGENT,TikTok*
 USER-AGENT,TIM*
 USER-AGENT,ting_en
-USER-AGENT,TVer-Release*
-USER-AGENT,Viu*
 USER-AGENT,walkman*
 USER-AGENT,WebTorrent*
 USER-AGENT,WeChat*
@@ -574,8 +536,6 @@ USER-AGENT,WeMusic*
 USER-AGENT,WeTV*
 USER-AGENT,xiami*
 USER-AGENT,youku*
-USER-AGENT,YouTube*
-USER-AGENT,YouTubeMusic*
 USER-AGENT,YYeTs*
 URL-REGEX,^https?:\/\/int[\w-\.]+iqiyi\.com
 IP-ASN,10111 // Zeofast Network （现上海吉实信息技术有限公司）
