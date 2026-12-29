@@ -1,4 +1,5 @@
 # 国内直连合并规则集 (Loon Remote Rule, policy=DIRECT)
+# Version: 1.0 (2026-12-29)
 # Updated: 2026-12-29
 # Sources (public): 规则修正 Unbreak; 国内媒体 Streaming; 微信直连 WeChat; ASN.China; ChinaMedia; LocalAreaNetwork; ChinaMax
 # LAN private ranges + GEOIP,CN included explicitly.
