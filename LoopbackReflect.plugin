@@ -1,0 +1,27 @@
+#!name = 回环反射（Tailscale 外部反射）
+#!desc = Loon 保持唯一 VPN 的同时恢复 10.7.0.1 回环，供 Madeira/StikJIT 开 JIT、SideStore 刷新使用。需配合：tailnet 常开主机上的反射服务 + Tailscale 后台批准 10.7.0.1/32 路由，缺一不可。
+#!author = 妲西纳
+#!homepage = https://github.com/k93799650-sudo/loon-plugins
+#!icon = https://api.dicebear.com/9.x/bottts-neutral/png?seed=Loopback&backgroundColor=ffd5dc
+#!date = 2027-01-01
+#!version = 1.0.0
+#!tag = 工具
+
+# ===== 使用前的一次性准备（插件管不到的部分）=====
+# 1) 反射主机（tailnet 里常开的 Linux）部署 loon-reflect 服务，
+#    IOS_IP 填 iPhone 的 Tailscale IP。
+# 2) Tailscale 后台（login.tailscale.com/admin/machines）批准
+#    反射主机通告的 10.7.0.1/32 子网路由。
+# 3) 给 Loon 里已有的 Tailscale 节点追加参数（原有参数、auth-key 保持不动）：
+#    allow-inbound=true,accept-routes=true,accept-dns=false,peer-passthrough-ports="49152-65535"
+# 4) 若你的 Tailscale 节点不叫「Tailscale」，把下面 [Rule] 里的节点名换成你的。
+# 注意：ipv6-vif = off 是全局设置，关掉本插件即恢复；日后 IPv6 有异常先怀疑它。
+# 另注意：若主配置里已有靠前的 10.0.0.0/8 直连规则，可能会抢先吞掉回环流量，
+# 启用后需用规则匹配验证 10.7.0.1 确实命中 Tailscale 节点。
+
+[General]
+ipv6-vif = off
+include-tun = 10.7.0.1/32
+
+[Rule]
+IP-CIDR,10.7.0.1/32,Tailscale,no-resolve
