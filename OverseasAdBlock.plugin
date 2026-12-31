@@ -1,0 +1,16 @@
+#!name = 海外去广告合集
+#!desc = 国外专用去广告与反追踪合集（Loon，国内规则不在此插件内）：全球广告网络 + AdGuard DNS 过滤表 + 全球追踪器拦截，全部 REJECT。网络层只能挡域名请求，网页留白与 YouTube/社交应用信息流广告挡不住；Advertising 含少量 URL-REGEX 规则需 MITM 才生效，其余规则免 MITM。与国内去广告规则叠加使用，重复项 Loon 自动去重。
+#!author = 妲西纳
+#!homepage = https://github.com/k93799650-sudo/loon-plugins
+#!date = 2026-12-31
+#!version = 1.0.0
+
+[Remote Rule]
+# 全球广告网络（blackmatrix7 Advertising，约 29 万条，海外广告联盟为主；表头更新 2026-10-28）
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Advertising/Advertising.list, policy=REJECT, tag=海外去广告-广告网络, enabled=true
+# AdGuard DNS 过滤表（blackmatrix7 转换的域名版，约 10.9 万条，全球广告/追踪/恶意域名；表头更新 2025-06-06，更新较慢）
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AdGuardSDNSFilter/AdGuardSDNSFilter_Domain.list, policy=REJECT, tag=海外去广告-AdGuardDNS, enabled=true
+# 全球追踪器与隐私（blackmatrix7 Privacy，约 4 万条域名后缀；表头更新 2025-12-08）
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Privacy/Privacy.list, policy=REJECT, tag=海外去广告-反追踪, enabled=true
+# 轻量替代（blackmatrix7 AdvertisingLite，约 3.8 万条；与第一条二选一，老设备或嫌全量太重时关第一条、开这条）
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AdvertisingLite/AdvertisingLite.list, policy=REJECT, tag=海外去广告-轻量版, enabled=false
